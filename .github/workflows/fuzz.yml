@@ -30,7 +30,7 @@ jobs:
           persist-credentials: false
       - name: Install nightly Rust, which cargo-fuzz needs
         run: rustup toolchain install nightly --profile minimal
-      - uses: taiki-e/install-action@86f7a0ffb25f40114606501a311ebcfaf882ea32 # v2.88.0
+      - uses: taiki-e/install-action@062d82859d20a0f57c83c675991076a8024f2d02 # v2.91.1
         with:
           tool: cargo-fuzz@0.13.1
       # The corpus is thousands of small files, so it lives in the cache rather than in Git, and each
